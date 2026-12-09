@@ -8,6 +8,7 @@ Published with GitHub Pages at https://stephansolverson.github.io/resume/
 | --- | --- |
 | `/resume/` (`index.html`) | General, long-term resume. Not tied to any one employer. |
 | `/resume/naselle/` (`naselle/index.html`) | Fish Hatchery Specialist 2 (In-Training), Naselle River Hatchery, WDFW job #2026-10077 |
+| `/resume/orchard/` (`orchard/index.html`) | Customer Success Manager (Spanish Speaking), Orchard Robotics, Washington / PNW |
 
 All pages share `style.css`, so a design change applies everywhere.
 
